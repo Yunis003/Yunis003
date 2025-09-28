@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning *Next*
 - 📫 How to reach me -> *yunisgulam@gmail.com*
-- <a href="https://yunis003.github.io/Portfolio/">My Portflio</a>
+- <a href="https://yunis003.github.io/MyPortfolio/">My Portflio</a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
