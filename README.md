@@ -3,7 +3,7 @@
 <h3 align="center">A passionate Software Developer</h3>
 <img align="right" alt="Coding" width="500" src="https://giffiles.alphacoders.com/222/222700.gif")>
 
-- 🌱 I’m currently learning *Next*
+- 🌱 I’m currently learning *Angular*
 - 📫 How to reach me -> *yunisgulam@gmail.com*
 - <a href="https://yunis003.github.io/MyPortfolio/">My Portflio</a>
 
