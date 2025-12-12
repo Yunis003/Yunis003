@@ -14,10 +14,24 @@
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
+  <a href="#">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="angular" width="40" />
+  </a>
+  <a href="https://rxjs.dev">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rxjs/rxjs-original.svg" alt="rxjs" width="40"/>
+</a>
+<a href="https://ngrx.io">
+  <img src="https://raw.githubusercontent.com/ngrx/platform/main/projects/ngrx.io/src/assets/images/badge.svg" alt="ngrx" width="40"/>
+</a>
+<a href="https://nx.dev">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/nx.svg" alt="Nx" width="40"/>
+</a>
+<a href="https://www.keycloak.org">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/keycloak.svg" alt="Keycloak" width="40"/>
+</a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
 </a>
-
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
