@@ -16,7 +16,7 @@
 
 ---
 
-- Currently working with **Angular** ecosystem.
+- Currently working with **Angular** ecosystem && learning **Nest**.
 - Alumnus of **Stanford University's Code in Place** & **Holberton School**.
 - Focused on building scalable enterprise solutions and clean architectures.
 
